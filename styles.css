@@ -1,6 +1,7 @@
 @import url("styles/header.css");
 @import url("styles/banner.css");
 @import url("styles/sobre.css");
+@import url("styles/colecao.css");
 
 :root {
   --font-family-primary: "Lato", sans-serif;

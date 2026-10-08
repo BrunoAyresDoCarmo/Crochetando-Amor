@@ -31,7 +31,9 @@
           <nav class="cabeçalho__navegação" aria-label="Navegação principal">
             <ul class="cabeçalho__navegação__lista">
               <li class="cabeçalho__navegação__lista__item">
-                <a href="#banner" class="cabeçalho__navegação__lista__item__link"
+                <a
+                  href="#banner"
+                  class="cabeçalho__navegação__lista__item__link"
                   >Início</a
                 >
               </li>
@@ -76,8 +78,8 @@
               Encomendar
             </a>
           </nav>
-          </div>
         </details>
+      </div>
     </header>
     <main>
       <section class="banner" id="banner">
@@ -149,6 +151,96 @@
           />
         </div>
       </section>
+      <section class="colecao">
+        <div class="colecao__topo">
+          <p class="colecao__titulo__secundario">Produtos feitos à mão</p>
+          <h2 class="colecao__titulo">
+            Bolsas <span class="colecao__titulo__destaque">artesanais</span>
+          </h2>
+        </div>
+
+        <div class="colecao__baixo">
+          <div
+            class="colecao__carrossel"
+            role="region"
+            aria-label="Bolsas artesanais, primeira fileira"
+          >
+            <button
+              class="colecao__botao colecao__botao--anterior"
+              aria-label="Bolsa anterior"
+            >
+              ‹
+            </button>
+            <div class="colecao__container">
+              <img
+                src="imagens/bolsa1.webp"
+                alt="Bolsa de crochê 1"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+              <img
+                src="imagens/bolsa2.webp"
+                alt="Bolsa de crochê 2"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+              <img
+                src="imagens/bolsa3.webp"
+                alt="Bolsa de crochê 3"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+            </div>
+            <button
+              class="colecao__botao colecao__botao--proximo"
+              aria-label="Próxima bolsa"
+            >
+              ›
+            </button>
+          </div>
+
+          <div
+            class="colecao__carrossel"
+            role="region"
+            aria-label="Bolsas artesanais, segunda fileira"
+          >
+            <button
+              class="colecao__botao colecao__botao--anterior"
+              aria-label="Bolsa anterior"
+            >
+              ‹
+            </button>
+            <div class="colecao__container">
+              <img
+                src="imagens/bolsa4.webp"
+                alt="Bolsa de crochê 4"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+              <img
+                src="imagens/bolsa5.webp"
+                alt="Bolsa de crochê 5"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+              <img
+                src="imagens/bolsa6.webp"
+                alt="Bolsa de crochê 6"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+            </div>
+            <button
+              class="colecao__botao colecao__botao--proximo"
+              aria-label="Próxima bolsa"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/colecao.js"></script>
   </body>
 </html>
