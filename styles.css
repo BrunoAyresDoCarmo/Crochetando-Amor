@@ -15,6 +15,11 @@
   --text-tertiary-color: #ead9bf;
   --text-quaternary-color: #1a0a03;
   --largura-texto: 46rem;
+  --largura-maxima: 140rem;
+  --espaco-lateral: max(
+    clamp(2rem, 6vw, 6rem),
+    calc((100% - var(--largura-maxima)) / 2)
+  );
 }
 
 html {

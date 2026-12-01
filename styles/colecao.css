@@ -78,6 +78,52 @@
   right: 0.5rem;
 }
 
+.colecao {
+  padding-block: 3rem 4rem;
+}
+
+.colecao__acao {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+  padding: 0 2rem;
+}
+
+/* o .botao--primario do menu tem margin-left: auto, aqui precisa zerar */
+.colecao__acao .botao--primario {
+  margin: 0;
+  width: min(100%, 24rem);
+  padding: 1rem 1.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(168, 82, 31, 0.3);
+}
+
+@media (min-width: 768px) {
+  .colecao {
+    padding-block: 5rem;
+  }
+
+  .colecao__topo {
+    padding-inline: 4rem;
+  }
+
+  .colecao__titulo__secundario {
+    font-size: 1.75rem;
+  }
+
+  .colecao__titulo {
+    font-size: 3.8rem;
+  }
+
+  .colecao__botao {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
 /* Desktop: as 3 bolsas cabem na tela, então não precisa de botão */
 @media (min-width: 1024px) {
   .colecao__bolsa {
@@ -89,3 +135,46 @@
     display: none;
   }
 }
+
+.colecao__botao {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--background-color-tertiary);
+  color: var(--text-primary-color);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.colecao__topo,
+.colecao__baixo,
+.colecao__acao {
+  width: min(100%, var(--largura-maxima));
+  margin-inline: auto;
+}
+
+.colecao__topo,
+.colecao__baixo {
+  padding-inline: 2rem;
+}
+
+.colecao__baixo {
+  gap: 2rem;
+}
+
+.colecao__titulo {
+  font-size: 4.5rem;
+}
+
+.colecao__acao .botao--primario {
+  width: auto;
+  font-size: 1rem;
+  padding: 1.1rem 2.5rem;
+}
+ 

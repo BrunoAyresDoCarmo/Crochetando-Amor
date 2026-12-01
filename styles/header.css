@@ -128,6 +128,7 @@
 .botao {
   display: inline-block;
   text-decoration: none;
+  text-align: center;
   text-transform: uppercase;
   font-size: 0.8rem;
   letter-spacing: 0.12em;
@@ -161,3 +162,72 @@
   outline-offset: 4px;
 }
 
+@media (min-width: 768px) {
+  .cabeçalho__topo {
+    padding: 1rem 2rem;
+  }
+
+  .cabeçalho__titulo {
+    font-size: 2.25rem;
+  }
+
+  .cabeçalho__navegação {
+    right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cabeçalho__topo {
+    gap: 3rem;
+    padding-inline: var(--espaco-lateral);
+  }
+
+  .cabeçalho__titulo {
+    font-size: 2.5rem;
+  }
+
+  /* o menu ocupa o espaço que sobra depois do logo */
+  .cabeçalho__menu {
+    display: block;
+    flex: 1;
+    margin-left: 0;
+  }
+
+  /* some o botão hambúrguer */
+  .cabeçalho__menu__toggle {
+    display: none;
+  }
+
+  /* os links ficam em linha, à direita */
+  .cabeçalho__menu[open] .cabeçalho__navegação {
+    position: static;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 2.5rem;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    background-color: transparent;
+  }
+
+  .cabeçalho__navegação__lista {
+    flex-direction: row;
+    gap: 3rem;
+  }
+
+  .cabeçalho__navegação__lista__item__link {
+    font-size: 1.1rem;
+  }
+
+  .cabeçalho__navegação .botao--primario {
+    margin: 0;
+    font-size: 1.1rem;
+    padding: 0.9rem 2rem;
+  }
+  
+}

@@ -97,3 +97,57 @@
   width: min(100%, 22rem);
   justify-self: center;
 }
+
+@media (min-width: 768px) {
+  .sobre {
+    padding-block: 6rem;
+    padding-inline: 4rem;
+  }
+
+  .sobre__descrição {
+    font-size: 1.35rem;
+  }
+
+  .sobre__descrição__secundario {
+    font-size: 1.125rem;
+  }
+
+  .sobre__indicador__valor {
+    font-size: 2rem;
+  }
+
+  .sobre__indicador__legenda {
+    font-size: 0.8rem;
+  }
+
+  .sobre__imagem {
+    width: min(100%, 28rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .sobre {
+    --largura-texto: 50rem;
+    grid-template-columns: 1.2fr 1fr;
+    gap: clamp(3rem, 8vw, 9rem);
+    padding-block: 8rem;
+    padding-inline: var(--espaco-lateral);
+  }
+
+  .sobre__titulo {
+    font-size: 4.5rem;
+  }
+
+  .sobre__descrição {
+    font-size: clamp(1.35rem, 1.5vw, 1.6rem);
+  }
+
+  .sobre__descrição__secundario {
+    font-size: clamp(1.125rem, 1.3vw, 1.35rem);
+  }
+
+  .sobre__imagem {
+    width: 100%;
+    max-width: 38rem;
+  }
+}
