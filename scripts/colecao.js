@@ -12,11 +12,23 @@ carrosseis.forEach((carrossel) => {
   };
 
   botaoProximo.addEventListener("click", () => {
-    container.scrollBy({ left: calcularPasso(), behavior: "smooth" });
+    const fim = container.scrollWidth - container.clientWidth;
+
+    if (container.scrollLeft >= fim - 10) {
+      container.scrollTo({ left: 0, behavior: "smooth" });
+    } else {
+      container.scrollBy({ left: calcularPasso(), behavior: "smooth" });
+    }
   });
 
   botaoAnterior.addEventListener("click", () => {
-    container.scrollBy({ left: -calcularPasso(), behavior: "smooth" });
+    const fim = container.scrollWidth - container.clientWidth;
+
+    if (container.scrollLeft <= 10) {
+      container.scrollTo({ left: fim, behavior: "smooth" });
+    } else {
+      container.scrollBy({ left: -calcularPasso(), behavior: "smooth" });
+    }
   });
 
   let arrastando = false;

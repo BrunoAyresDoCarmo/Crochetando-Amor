@@ -43,27 +43,31 @@
                 >
               </li>
               <li class="cabeçalho__navegação__lista__item">
-                <a href="#" class="cabeçalho__navegação__lista__item__link"
+                <a
+                  href="#bolsas"
+                  class="cabeçalho__navegação__lista__item__link"
                   >Bolsas</a
                 >
               </li>
               <li class="cabeçalho__navegação__lista__item">
-                <a href="#" class="cabeçalho__navegação__lista__item__link"
+                <a
+                  href="#colecoes"
+                  class="cabeçalho__navegação__lista__item__link"
                   >Coleções</a
                 >
               </li>
               <li class="cabeçalho__navegação__lista__item">
-                <a href="#" class="cabeçalho__navegação__lista__item__link"
+                <a href="#clientes" class="cabeçalho__navegação__lista__item__link"
                   >Clientes</a
                 >
               </li>
               <li class="cabeçalho__navegação__lista__item">
-                <a href="#" class="cabeçalho__navegação__lista__item__link"
+                <a href="#duvidas" class="cabeçalho__navegação__lista__item__link"
                   >Dúvidas</a
                 >
               </li>
               <li class="cabeçalho__navegação__lista__item">
-                <a href="#" class="cabeçalho__navegação__lista__item__link"
+                <a href="#contato" class="cabeçalho__navegação__lista__item__link"
                   >Contato</a
                 >
               </li>
@@ -151,7 +155,7 @@
           />
         </div>
       </section>
-      <section class="colecao">
+      <section class="colecao" id="bolsas">
         <div class="colecao__topo">
           <p class="colecao__titulo__secundario">Produtos feitos à mão</p>
           <h2 class="colecao__titulo">
@@ -187,6 +191,18 @@
               <img
                 src="imagens/bolsa3.webp"
                 alt="Bolsa de crochê 3"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+              <img
+                src="imagens/bolsa7.webp"
+                alt="Bolsa de crochê 7"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+              <img
+                src="imagens/bolsa8.webp"
+                alt="Bolsa de crochê 8"
                 class="colecao__bolsa"
                 loading="lazy"
               />
@@ -229,6 +245,18 @@
                 class="colecao__bolsa"
                 loading="lazy"
               />
+              <img
+                src="imagens/bolsa9.webp"
+                alt="Bolsa de crochê 9"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
+              <img
+                src="imagens/bolsa11.webp"
+                alt="Bolsa de crochê 11"
+                class="colecao__bolsa"
+                loading="lazy"
+              />
             </div>
             <button
               class="colecao__botao colecao__botao--proximo"
@@ -250,7 +278,293 @@
           </div>
         </div>
       </section>
+      <section class="pet" id="colecoes">
+        <div class="pet__conteudo">
+          <p class="pet__titulo__secundario">Coleção Pet</p>
+          <h2 class="pet__titulo">
+            Amor em cada <span class="pet__titulo__destaque">ponta</span>
+          </h2>
+          <p class="pet__descrição">
+            Acessórios de crochê para pets, feitos com o mesmo carinho das
+            nossas bolsas: carinhas, roupinhas e muito mais.
+          </p>
+          <ul class="pet__itens">
+            <li class="pet__item">Carinhas</li>
+            <li class="pet__item">Roupinhas</li>
+            <li class="pet__item">E muito mais</li>
+          </ul>
+          <a
+            class="botao botao--primario"
+            href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20encomendar%20pe%C3%A7as%20da%20cole%C3%A7%C3%A3o%20pet!"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Encomendar peças pet pelo WhatsApp (abre em nova aba)"
+          >
+            Encomendar para o pet
+          </a>
+        </div>
+
+        <div
+          class="colecao__carrossel pet__carrossel"
+          role="region"
+          aria-label="Peças da coleção pet"
+        >
+          <button
+            class="colecao__botao colecao__botao--anterior"
+            aria-label="Peça anterior"
+          >
+            ‹
+          </button>
+          <div class="colecao__container">
+            <img
+              src="imagens/pet1.webp"
+              alt="Peça de crochê para pet 1"
+              class="pet__foto"
+              loading="lazy"
+            />
+            <img
+              src="imagens/pet2.webp"
+              alt="Peça de crochê para pet 2"
+              class="pet__foto"
+              loading="lazy"
+            />
+          </div>
+          <button
+            class="colecao__botao colecao__botao--proximo"
+            aria-label="Próxima peça"
+          >
+            ›
+          </button>
+        </div>
+      </section>
+      <section class="clientes" id="clientes">
+        <div class="clientes__topo">
+          <p class="clientes__titulo__secundario">Depoimentos</p>
+          <h2 class="clientes__titulo">
+            O que nossas
+            <span class="clientes__titulo__destaque">clientes</span> dizem
+          </h2>
+          <p class="clientes__descrição">
+            Cada depoimento é a prova de que o amor colocado em cada peça chega
+            até quem recebe.
+          </p>
+        </div>
+
+        <ul class="clientes__lista">
+          <li class="clientes__cartao">
+            <span
+              class="clientes__estrelas"
+              role="img"
+              aria-label="5 de 5 estrelas"
+              >★★★★★</span
+            >
+            <p class="clientes__texto">
+              A bolsa chegou perfeita! O acabamento é impecável, parece uma peça
+              de grife. Amei demais!
+            </p>
+            <div class="clientes__autor">
+              <span class="clientes__avatar" aria-hidden="true">A</span>
+              <span class="clientes__nome">Ana Paula S.</span>
+            </div>
+          </li>
+          <li class="clientes__cartao">
+            <span
+              class="clientes__estrelas"
+              role="img"
+              aria-label="5 de 5 estrelas"
+              >★★★★★</span
+            >
+            <p class="clientes__texto">
+              Fiz uma encomenda personalizada e ficou exatamente como eu queria.
+              Elaine é muito atenciosa!
+            </p>
+            <div class="clientes__autor">
+              <span class="clientes__avatar" aria-hidden="true">C</span>
+              <span class="clientes__nome">Camila R.</span>
+            </div>
+          </li>
+          <li class="clientes__cartao">
+            <span
+              class="clientes__estrelas"
+              role="img"
+              aria-label="5 de 5 estrelas"
+              >★★★★★</span
+            >
+            <p class="clientes__texto">
+              Já é a terceira bolsa que compro. Qualidade incrível e entrega
+              super rápida. Recomendo a todas!
+            </p>
+            <div class="clientes__autor">
+              <span class="clientes__avatar" aria-hidden="true">J</span>
+              <span class="clientes__nome">Juliana M.</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="duvidas" id="duvidas">
+        <div class="duvidas__topo">
+          <p class="duvidas__titulo__secundario">Dúvidas</p>
+          <h2 class="duvidas__titulo">
+            Perguntas
+            <span class="duvidas__titulo__destaque">frequentes</span>
+          </h2>
+          <p class="duvidas__descrição">Não encontrou o que precisava?</p>
+          <a
+            class="duvidas__link"
+            href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida!"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Perguntar no WhatsApp (abre em nova aba)"
+            >Perguntar no WhatsApp →</a
+          >
+        </div>
+
+        <div class="duvidas__lista">
+          <details class="duvidas__item" name="duvidas">
+            <summary class="duvidas__pergunta">
+              Vocês fazem encomendas personalizadas?
+            </summary>
+            <p class="duvidas__resposta">
+              Sim, trabalhamos com peças personalizadas em cor, tamanho e
+              estilo. Entre em contato pelo WhatsApp e criamos juntos.
+            </p>
+          </details>
+          <details class="duvidas__item" name="duvidas">
+            <summary class="duvidas__pergunta">
+              Qual é o prazo de confecção?
+            </summary>
+            <p class="duvidas__resposta">
+              O prazo varia conforme a peça, mas geralmente fica entre 7 e 15
+              dias úteis após a confirmação do pedido.
+            </p>
+          </details>
+          <details class="duvidas__item" name="duvidas">
+            <summary class="duvidas__pergunta">Como faço para pedir?</summary>
+            <p class="duvidas__resposta">
+              É simples: fale pelo WhatsApp, escreva o que deseja e confirmamos
+              os detalhes.
+            </p>
+          </details>
+          <details class="duvidas__item" name="duvidas">
+            <summary class="duvidas__pergunta">
+              Quais são as formas de pagamento?
+            </summary>
+            <p class="duvidas__resposta">
+              Aceitamos Pix, cartão de crédito (inclusive parcelado) e
+              transferência bancária.
+            </p>
+          </details>
+          <details class="duvidas__item" name="duvidas">
+            <summary class="duvidas__pergunta">
+              Fazem envio para todo o Brasil?
+            </summary>
+            <p class="duvidas__resposta">
+              Sim, enviamos via Correios e transportadora para todo o território
+              nacional.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contato" id="contato">
+        <div class="contato__conteudo">
+          <p class="contato__titulo__secundario">Vamos conversar</p>
+          <h2 class="contato__titulo">
+            Entre em <span class="contato__titulo__destaque">contato</span>
+          </h2>
+          <p class="contato__descrição">
+            Encomendas, dúvidas ou apenas um olá. A Elaine responde rapidinho
+            pelo WhatsApp!
+          </p>
+        </div>
+
+        <div class="contato__canais">
+          <a
+            class="contato__canal contato__canal--whatsapp"
+            href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Falar pelo WhatsApp (abre em nova aba)"
+          >
+            <svg
+              class="contato__icone"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            </svg>
+            <span class="contato__canal__texto">
+              <span class="contato__canal__rotulo">WhatsApp</span>
+              <span class="contato__canal__valor">Fale conosco agora</span>
+            </span>
+            <span class="contato__canal__seta" aria-hidden="true">→</span>
+          </a>
+
+          <a
+            class="contato__canal contato__canal--email"
+            href="mailto:crochetandocoamorby@gmail.com"
+          >
+            <svg
+              class="contato__icone"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span class="contato__canal__texto">
+              <span class="contato__canal__rotulo">E-mail</span>
+              <span class="contato__canal__valor"
+                >crochetandocoamorby@gmail.com</span
+              >
+            </span>
+            <span class="contato__canal__seta" aria-hidden="true">→</span>
+          </a>
+
+          <div class="contato__pagamento">
+            <p class="contato__pagamento__titulo">Formas de pagamento</p>
+            <ul class="contato__pagamento__lista">
+              <li class="contato__pagamento__item">Pix</li>
+              <li class="contato__pagamento__item">Cartão de crédito</li>
+              <li class="contato__pagamento__item">Transferência</li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </main>
+    <footer class="rodape">
+      <div class="rodape__marca">
+        <p class="rodape__titulo">Crochetando com Amor</p>
+        <p class="rodape__assinatura">By Elaine Oliveira</p>
+      </div>
+
+      <nav class="rodape__navegação" aria-label="Navegação do rodapé">
+        <ul class="rodape__lista">
+          <li><a class="rodape__link" href="#banner">Início</a></li>
+          <li><a class="rodape__link" href="#sobre">Sobre</a></li>
+          <li><a class="rodape__link" href="#bolsas">Bolsas</a></li>
+          <li><a class="rodape__link" href="#colecoes">Coleções</a></li>
+          <li><a class="rodape__link" href="#clientes">Clientes</a></li>
+          <li><a class="rodape__link" href="#duvidas">Dúvidas</a></li>
+          <li><a class="rodape__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <p class="rodape__direitos">
+        © 2026 Crochetando com Amor. Todos os direitos reservados.
+      </p>
+    </footer>
     <script src="scripts/menu.js"></script>
     <script src="scripts/colecao.js"></script>
   </body>

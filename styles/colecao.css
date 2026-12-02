@@ -34,6 +34,7 @@
 
 .colecao__container {
   display: flex;
+  align-items: flex-start;
   gap: 1rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -52,6 +53,9 @@
 .colecao__bolsa {
   flex: 0 0 50%;
   width: 50%;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  object-fit: cover;
   scroll-snap-align: center;
   border-radius: 1rem;
   border: 0.2rem solid var(--background-color-tertiary);
@@ -130,10 +134,6 @@
     flex: 0 0 calc((100% - 2rem) / 3);
     width: calc((100% - 2rem) / 3);
   }
-
-  .colecao__botao {
-    display: none;
-  }
 }
 
 .colecao__botao {
@@ -177,4 +177,3 @@
   font-size: 1rem;
   padding: 1.1rem 2.5rem;
 }
- 

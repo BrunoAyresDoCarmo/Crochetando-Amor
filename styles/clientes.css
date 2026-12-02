@@ -1,0 +1,140 @@
+.clientes {
+  /* fundo bege, para alternar com as seções vizinhas */
+  background-color: var(--text-tertiary-color);
+  padding: 5rem 2rem;
+}
+
+.clientes__topo {
+  margin-bottom: 3rem;
+}
+
+.clientes__titulo__secundario {
+  font-family: var(--font-family-tertiary);
+  font-size: 1.5rem;
+  color: var(--text-secondary-color);
+}
+
+.clientes__titulo {
+  font-family: var(--font-family-secondary);
+  font-size: 3.2rem;
+  color: var(--text-quaternary-color);
+  margin: 2rem 0;
+  line-height: 1.3;
+}
+
+.clientes__titulo__destaque {
+  color: var(--background-color-tertiary);
+}
+
+.clientes__descrição {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--background-color);
+  max-width: 40ch;
+}
+
+.clientes__lista {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.clientes__cartao {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 2rem;
+  background-color: var(--background-color-secondary);
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(44, 21, 5, 0.08);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.clientes__cartao:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 2rem rgba(44, 21, 5, 0.15);
+}
+
+/* aspas grandes decorativas no canto do cartão */
+.clientes__cartao::before {
+  content: "\201D";
+  position: absolute;
+  top: 0.5rem;
+  right: 1.5rem;
+  font-family: var(--font-family-secondary);
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--text-tertiary-color);
+}
+
+.clientes__estrelas {
+  font-size: 1.1rem;
+  letter-spacing: 0.2rem;
+  color: var(--text-secondary-color);
+}
+
+.clientes__texto {
+  font-family: var(--font-family-secondary);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--background-color);
+}
+
+.clientes__autor {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.clientes__avatar {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: var(--background-color-tertiary);
+  color: var(--text-primary-color);
+  font-family: var(--font-family-secondary);
+}
+
+.clientes__nome {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--background-color-tertiary);
+}
+
+@media (min-width: 768px) {
+  .clientes {
+    padding: 6rem 4rem;
+  }
+
+  .clientes__titulo {
+    font-size: 3.8rem;
+  }
+
+  .clientes__titulo__secundario {
+    font-size: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .clientes {
+    padding-block: 8rem;
+    padding-inline: var(--espaco-lateral);
+  }
+
+  .clientes__titulo {
+    font-size: 4.5rem;
+  }
+
+  .clientes__lista {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}

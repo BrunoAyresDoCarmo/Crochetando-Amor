@@ -2,6 +2,11 @@
 @import url("styles/banner.css");
 @import url("styles/sobre.css");
 @import url("styles/colecao.css");
+@import url("styles/pet.css");
+@import url("styles/clientes.css");
+@import url("styles/duvidas.css");
+@import url("styles/contato.css");
+@import url("styles/rodape.css");
 
 :root {
   --font-family-primary: "Lato", sans-serif;
