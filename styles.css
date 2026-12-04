@@ -7,6 +7,7 @@
 @import url("styles/duvidas.css");
 @import url("styles/contato.css");
 @import url("styles/rodape.css");
+@import url("styles/maternidade.css");
 
 :root {
   --font-family-primary: "Lato", sans-serif;

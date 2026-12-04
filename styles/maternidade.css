@@ -1,0 +1,114 @@
+.maternidade {
+  background-color: var(--background-color-secondary);
+  padding: 5rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.maternidade__titulo__secundario {
+  font-family: var(--font-family-tertiary);
+  font-size: 1.5rem;
+  color: var(--text-secondary-color);
+}
+
+.maternidade__titulo {
+  font-family: var(--font-family-secondary);
+  font-size: 3.2rem;
+  color: var(--text-quaternary-color);
+  margin: 2rem 0;
+  line-height: 1.3;
+}
+
+.maternidade__titulo__destaque {
+  color: var(--background-color-tertiary);
+  display: block;
+  margin-top: -1rem;
+}
+
+.maternidade__descrição {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--background-color);
+  max-width: 40ch;
+  margin-bottom: 2rem;
+}
+
+.maternidade__itens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.maternidade__item {
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--background-color-tertiary);
+  border-radius: 999px;
+  color: var(--background-color-tertiary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.maternidade__conteudo .botao--primario {
+  margin: 0;
+}
+
+.maternidade__carrossel {
+  width: min(100%, 30rem);
+  justify-self: center;
+}
+
+.maternidade__foto {
+  flex: 0 0 100%;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  scroll-snap-align: center;
+  border-radius: 1rem;
+  border: 0.2rem solid var(--background-color-tertiary);
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+@media (min-width: 768px) {
+  .maternidade {
+    padding: 6rem 4rem;
+  }
+
+  .maternidade__titulo {
+    font-size: 3.8rem;
+  }
+
+  .maternidade__titulo__secundario {
+    font-size: 1.75rem;
+  }
+
+  .maternidade__descrição {
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .maternidade {
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(3rem, 8vw, 9rem);
+    padding-block: 8rem;
+    padding-inline: var(--espaco-lateral);
+  }
+
+  .maternidade__titulo {
+    font-size: 4.5rem;
+  }
+
+  .maternidade__descrição {
+    font-size: clamp(1.25rem, 1.5vw, 1.5rem);
+  }
+
+  .maternidade__carrossel {
+    width: 100%;
+    max-width: 32rem;
+  }
+}
